@@ -38,7 +38,7 @@
     </header>
 
     <!-- ========== Hero Section ========= -->
-    <section class="hero">
+    <section class="hero" id="home">
 
         <div class="hero-bg-grid"></div>
         <div class="hero-glow"></div>
@@ -346,7 +346,7 @@
     </section>
 
     <!-- ========== Education Timeline ========= -->
-    <section class="education-section">
+    <section class="education-section" id="education">
         <div class="edu-container">
 
             <div class="edu-header">
@@ -401,7 +401,7 @@
     </section>
 
     <!-- ========== Projects ========= -->
-    <section class="projects-section">
+    <section class="projects-section" id="projects">
         <div class="projects-container">
 
             <div class="projects-header">
@@ -643,14 +643,75 @@
         </div>
     </section>
 
-    <!-- ========== Contact ========= -->
+    <section class="about" id="about">
+        <div class="about-inner">
+
+            <div class="about-header">
+                <span class="about-eyebrow">About Me</span>
+                <h2 class="about-heading">Get to Know Me</h2>
+                <p class="about-sub">A developer who cares about clean code, scalable systems, and great user
+                    experiences.</p>
+            </div>
+
+            <div class="about-container">
+
+                <!-- LEFT -->
+                <div class="about-image">
+                    <div class="image-card">
+                        <div class="image-card-inner">
+                            <img src="assets/faizal.png" alt="Faizal Hassan">
+                        </div>
+
+                        <div class="badge badge-1">
+                            <i class='bx bx-code-alt'></i>
+                            Full Stack Developer
+                        </div>
+                        <div class="badge badge-2">
+                            <i class='bx bx-bulb'></i>
+                            Problem Solver
+                        </div>
+                        <div class="badge badge-3">
+                            <i class='bx bx-search-alt'></i>
+                            Solution Explorer
+                        </div>
+                        <div class="badge badge-4">
+                            <i class='bx bx-data'></i>
+                            .NET Developer
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT -->
+                <div class="about-content">
+                    <h3>Passionate about crafting modern web experiences.</h3>
+
+                    <p>
+                        I'm <strong>Faizal Hassan</strong>, a Software Engineering student
+                        focused on building clean, scalable, and user-friendly web
+                        applications using ASP.NET Core MVC and modern frontend technologies.
+                    </p>
+
+                    <div class="about-tech">
+                        <span>ASP.NET Core</span>
+                        <span>C#</span>
+                        <span>SQL Server</span>
+                        <span>JavaScript</span>
+                        <span>HTML / CSS</span>
+                        <span>REST APIs</span>
+                    </div>
+
+                    <div>
+    </section>
+
+    <!----==========Contact=========-->
     <section class="contact-section" id="contact">
         <div class="contact-container">
 
             <div class="contact-header">
                 <span class="contact-eyebrow">Get In Touch</span>
                 <h2 class="contact-title">Let's Build Something</h2>
-                <p class="contact-sub">Have a project in mind or a role to fill? Send a message — I usually reply
+                <p class="contact-sub">Have a project in mind or a role to fill? Send a message — I
+                    usually reply
                     within a day.</p>
             </div>
 
@@ -661,7 +722,8 @@
                     <div class="contact-info-glow"></div>
 
                     <h3 class="contact-info-title">Contact Details</h3>
-                    <p class="contact-info-desc">Reach out directly, or use the form — whichever's easier for you.
+                    <p class="contact-info-desc">Reach out directly, or use the form — whichever's
+                        easier for you.
                     </p>
 
                     <div class="contact-info-list">
@@ -703,7 +765,8 @@
                             </span>
                             <span class="contact-info-text">
                                 <span class="contact-info-label">Availability</span>
-                                <span class="contact-info-value">Open for freelance &amp; remote roles</span>
+                                <span class="contact-info-value">Open for freelance &amp; remote
+                                    roles</span>
                             </span>
                         </div>
                     </div>
@@ -778,6 +841,88 @@
             </div>
         </div>
     </section>
+
+    <!-- ========== Footer ========= -->
+    <footer class="site-footer">
+        <div class="footer-container">
+
+            <div class="footer-top">
+
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="logo-avatar">FH</div>
+                        <div class="logo-text">
+                            <span class="logo-name footer-logo-name">Faizal Hassan</span>
+                            <span class="logo-role">Software Engineer</span>
+                        </div>
+                    </div>
+                    <p class="footer-tagline">
+                        .NET Full-Stack Developer crafting performant, scalable web applications
+                        with modern
+                        Microsoft technologies.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-btn" aria-label="GitHub profile">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.87-1.54-3.87-1.54-.53-1.33-1.29-1.69-1.29-1.69-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.07.78 2.16 0 1.56-.01 2.82-.01 3.2 0 .31.21.67.8.56A10.52 10.52 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-btn" aria-label="LinkedIn profile">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M20.45 20.45h-3.56v-5.58c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.68H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.62 0 4.28 2.38 4.28 5.48v6.26ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45Z" />
+                            </svg>
+                        </a>
+                        <a href="mailto:faizal.hassan@example.com" class="social-btn" aria-label="Send an email">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="4" width="20" height="16" rx="2" />
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links-group">
+                    <div class="footer-col">
+                        <h4 class="footer-col-title">Navigate</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#projects">Work</a></li>
+                            <li><a href="#education">Education</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4 class="footer-col-title">Get In Touch</h4>
+                        <ul>
+                            <li><a href="mailto:faizal.hassan@example.com">faizal.hassan@example.com</a>
+                            </li>
+                            <li><span class="footer-static">Sindh, Pakistan</span></li>
+                            <li><a href="#contact">Send a message ↗</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <span class="footer-copy">© 2026 Faizal Hassan. All rights reserved.</span>
+                <span class="footer-credit">Built with HTML, CSS &amp; JavaScript</span>
+                <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+                    Back to top
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 19V5" />
+                        <path d="m5 12 7-7 7 7" />
+                    </svg>
+                </button>
+            </div>
+
+        </div>
+    </footer>
 
     <script src="script.js"></script>
 </body>
