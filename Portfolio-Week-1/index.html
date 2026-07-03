@@ -5,38 +5,781 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <title>Faizal Hassan - Portfolio</title>
+    <title>Faizal Hassan — .NET Developer</title>
 </head>
 
 <body>
-    <main class="main">
-        <header>
-            <!-- ========= Navar ========== -->
-            <nav class="navbar">
-                <div class="nav-logo">
-                    <div class="logo-icon"></div>
-                    <div class="logo-text">
-                        <div class="upper-text"></div>
-                        <div class="lower-text"></div>
+
+    <!-- ========= Navbar ========== -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-logo">
+                <div class="logo-avatar">FH</div>
+                <div class="logo-text">
+                    <span class="logo-name">Faizal Hassan</span>
+                    <span class="logo-role">Software Engineer</span>
+                </div>
+            </div>
+
+            <div class="nav-menu">
+                <ul>
+                    <li><a href="#" class="nav-link">Home</a></li>
+                    <li><a href="#" class="nav-link">Services</a></li>
+                    <li><a href="#" class="nav-link">About</a></li>
+                    <li><a href="#" class="nav-link">Work</a></li>
+                    <li><a href="#" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-cta">
+                <a href="#" class="btn-hire">Hire Me <span class="btn-arrow">↗</span></a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ========== Hero Section ========= -->
+    <section class="hero">
+
+        <div class="hero-bg-grid"></div>
+        <div class="hero-glow"></div>
+
+        <div class="hero-content">
+            <!-- Left -->
+            <div class="hero-left">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    Available for Freelance &amp; Remote Work
+                </div>
+
+                <h1 class="hero-title">
+                    Building <span class="title-accent">Custom</span><br>
+                    Web Solutions
+                </h1>
+
+                <p class="hero-para">
+                    .NET Full-Stack Developer from Sindh, Pakistan — crafting performant, scalable web applications with
+                    modern Microsoft technologies.
+                </p>
+
+                <div class="hero-cta">
+                    <a href="#" class="btn-primary">View My Work</a>
+                    <a href="#" class="btn-secondary">Download CV</a>
+                </div>
+
+                <div class="hero-tech-stack">
+                    <span class="tech-label">Stack</span>
+                    <div class="tech-pills">
+                        <span class="pill">.NET Core</span>
+                        <span class="pill">Angular</span>
+                        <span class="pill">SQL Server</span>
                     </div>
                 </div>
-                <div class="nav-menu">
-                    <ul>
-                        <li><a href="#">Home</a></li>
-                        <li><a href="#">Services</a></li>
-                        <li><a href="#">Who am i?</a></li>
-                        <li><a href="#">My Work</a></li>
-                        <li><a href="#">Contact</a></li>
-                    </ul>
+            </div>
+
+            <!-- Right: Code Editor -->
+            <div class="hero-right">
+                <div class="editor-wrapper">
+                    <div class="editor-glow-ring"></div>
+                    <div class="code-editor">
+
+                        <!-- Title Bar -->
+                        <div class="editor-titlebar">
+                            <div class="editor-dots">
+                                <span class="dot dot-red"></span>
+                                <span class="dot dot-yellow"></span>
+                                <span class="dot dot-green"></span>
+                            </div>
+                            <div class="editor-tab">
+                                <svg class="tab-icon-svg" viewBox="0 0 16 16" fill="none">
+                                    <rect width="16" height="16" rx="3" fill="#512BD4" />
+                                    <text x="2.5" y="12" font-size="9" font-weight="700" fill="white"
+                                        font-family="sans-serif">C#</text>
+                                </svg>
+                                FaizalHassan.cs
+                            </div>
+                            <div class="editor-tab-spacer"></div>
+                        </div>
+
+                        <!-- Code Body -->
+                        <div class="editor-body">
+                            <pre class="code-block"><span class="line"><span class="ln">1</span><span class="c1">// Faizal Hassan — .NET Full Stack Developer</span></span>
+<span class="line"><span class="ln">2</span></span>
+<span class="line"><span class="ln">3</span><span class="kw">namespace</span> <span class="ns">Portfolio</span></span>
+<span class="line"><span class="ln">4</span>{</span>
+<span class="line"><span class="ln">5</span>    <span class="kw">public class</span> <span class="type">Developer</span></span>
+<span class="line"><span class="ln">6</span>    {</span>
+<span class="line"><span class="ln">7</span>        <span class="kw">public string</span> <span class="prop">Name</span> = <span class="str">"Faizal Hassan"</span>;</span>
+<span class="line"><span class="ln">8</span>        <span class="kw">public string[]</span> <span class="prop">Stack</span> = { <span class="str">".NET Core"</span>, <span class="str">"Angular"</span>, <span class="str">"SQL"</span> };</span>
+<span class="line"><span class="ln">9</span>        <span class="kw">public bool</span> <span class="prop">Available</span> = <span class="kw">true</span>;</span>
+<span class="line"><span class="ln">10</span></span>
+<span class="line"><span class="ln">11</span>        <span class="kw">public void</span> <span class="fn">Main</span>()</span>
+<span class="line"><span class="ln">12</span>        {</span>
+<span class="line"><span class="ln">13</span>            <span class="type">Console</span>.<span class="fn">WriteLine</span>(<span class="str">"Open to opportunities!"</span>);</span>
+<span class="line"><span class="ln">14</span>            <span class="kw">this</span>.<span class="fn">Build</span>();</span>
+<span class="line"><span class="ln">15</span>        }</span>
+<span class="line"><span class="ln">16</span>    }</span>
+<span class="line"><span class="ln">17</span>}</span>
+</pre>
+                        </div>
+
+                        <!-- Footer Terminal -->
+                        <div class="editor-footer">
+                            <div class="footer-left">
+                                <span class="footer-branch">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <circle cx="6" cy="6" r="3" />
+                                        <circle cx="18" cy="18" r="3" />
+                                        <path d="M6 9v5a2 2 0 002 2h4" />
+                                        <path d="M6 9v2a2 2 0 002 2h2" />
+                                    </svg>
+                                    main
+                                </span>
+                                <span class="footer-path">~/faizal-portfolio</span>
+                            </div>
+                            <div class="footer-cmd">
+                                <span class="prompt">$</span> dotnet build
+                            </div>
+                            <div class="footer-status">
+                                <span class="status-dot"></span>
+                                BUILD SUCCEEDED
+                            </div>
+                        </div>
+
+                    </div>
                 </div>
-                <div class="nav-cta">
-                    <button>
-                        <a href="#">Hire Me</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== Tech Marquee ========= -->
+    <section class="tech-marquee-section">
+        <div class="marquee-header">
+            <span class="marquee-eyebrow">Tech Stack</span>
+        </div>
+
+        <div class="marquee-viewport">
+            <div class="marquee-track">
+
+                <!-- Set A -->
+                <div class="tech-item">
+                    <span class="tech-badge" style="--badge-bg:#DD0031;">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
+                            <path d="M12 2l9 3.2-1.4 12L12 22l-7.6-4.8L3 5.2 12 2z" fill="#fff" opacity="0.15" />
+                            <path d="M12 3.6L4.4 6.3l1.2 10.4L12 20.4l6.4-3.7 1.2-10.4L12 3.6z" stroke="#fff"
+                                stroke-width="1.1" fill="none" />
+                            <path d="M12 6.2L7.6 16h1.7l.9-2.2h3.6l.9 2.2h1.7L12 6.2zm0 3l1.3 3.2h-2.6L12 9.2z"
+                                fill="#fff" />
+                        </svg>
+                    </span>
+                    <span class="tech-name">Angular</span>
+                </div>
+
+                <div class="tech-item">
+                    <span class="tech-badge" style="--badge-bg:#512BD4;">
+                        <span class="tech-glyph">.NET</span>
+                    </span>
+                    <span class="tech-name">.NET Core MVC</span>
+                </div>
+
+                <div class="tech-item">
+                    <span class="tech-badge" style="--badge-bg:#68217A;">
+                        <span class="tech-glyph">C#</span>
+                    </span>
+                    <span class="tech-name">C#</span>
+                </div>
+
+                <div class="tech-item">
+                    <span class="tech-badge" style="--badge-bg:#E34F26;">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="#fff">
+                            <path
+                                d="M4 3h16l-1.5 16.5L12 21l-6.5-1.5L4 3zm3.1 3l.4 4.4h8.6l-.3 3-3.8 1-3.8-1-.2-2.2H6.4l.4 4.5L12 17.2l5.2-1.5.7-8H8.9l-.1-1.3h9.1l.2-2.4H7.1z" />
+                        </svg>
+                    </span>
+                    <span class="tech-name">HTML5</span>
+                </div>
+
+                <div class="tech-item">
+                    <span class="tech-badge" style="--badge-bg:#1572B6;">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="#fff">
+                            <path
+                                d="M4 3h16l-1.5 16.5L12 21l-6.5-1.5L4 3zm12.8 5.9H8.7l.2 2.2h7.5l-.6 6.4-3.8 1.1-3.8-1.1-.2-2.6h2.2l.1 1.1 1.7.5 1.7-.5.2-2.4H8.1l-.6-6.6h9.9l-.6 1.9z" />
+                        </svg>
+                    </span>
+                    <span class="tech-name">CSS3</span>
+                </div>
+
+                <div class="tech-item">
+                    <span class="tech-badge" style="--badge-bg:#F7DF1E;">
+                        <span class="tech-glyph" style="color:#111;">JS</span>
+                    </span>
+                    <span class="tech-name">JavaScript</span>
+                </div>
+
+                <div class="tech-item">
+                    <span class="tech-badge" style="--badge-bg:#CC2927;">
+                        <span class="tech-glyph" style="font-size:9px;">SQL</span>
+                    </span>
+                    <span class="tech-name">SQL Server</span>
+                </div>
+
+                <div class="tech-item">
+                    <span class="tech-badge" style="--badge-bg:#7952B3;">
+                        <span class="tech-glyph" style="font-size:9px;">B</span>
+                    </span>
+                    <span class="tech-name">Bootstrap</span>
+                </div>
+
+                <div class="tech-item">
+                    <span class="tech-badge" style="--badge-bg:#0078D4;">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="#fff">
+                            <path d="M8.5 3.5L3 15.5h4.2L10 9l3.6 9H21L13.5 3.5H8.5z" />
+                        </svg>
+                    </span>
+                    <span class="tech-name">Azure</span>
+                </div>
+
+                <div class="tech-item">
+                    <span class="tech-badge" style="--badge-bg:#F05032;">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4">
+                            <circle cx="6" cy="6" r="3" />
+                            <circle cx="18" cy="18" r="3" />
+                            <path d="M6 9v5a2 2 0 002 2h4" />
+                            <path d="M6 9v2a2 2 0 002 2h2" />
+                        </svg>
+                    </span>
+                    <span class="tech-name">Git</span>
+                </div>
+
+                <!-- Set B (duplicate for seamless loop) -->
+                <div class="tech-item" aria-hidden="true">
+                    <span class="tech-badge" style="--badge-bg:#DD0031;">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
+                            <path d="M12 2l9 3.2-1.4 12L12 22l-7.6-4.8L3 5.2 12 2z" fill="#fff" opacity="0.15" />
+                            <path d="M12 3.6L4.4 6.3l1.2 10.4L12 20.4l6.4-3.7 1.2-10.4L12 3.6z" stroke="#fff"
+                                stroke-width="1.1" fill="none" />
+                            <path d="M12 6.2L7.6 16h1.7l.9-2.2h3.6l.9 2.2h1.7L12 6.2zm0 3l1.3 3.2h-2.6L12 9.2z"
+                                fill="#fff" />
+                        </svg>
+                    </span>
+                    <span class="tech-name">Angular</span>
+                </div>
+
+                <div class="tech-item" aria-hidden="true">
+                    <span class="tech-badge" style="--badge-bg:#512BD4;">
+                        <span class="tech-glyph">.NET</span>
+                    </span>
+                    <span class="tech-name">.NET Core MVC</span>
+                </div>
+
+                <div class="tech-item" aria-hidden="true">
+                    <span class="tech-badge" style="--badge-bg:#68217A;">
+                        <span class="tech-glyph">C#</span>
+                    </span>
+                    <span class="tech-name">C#</span>
+                </div>
+
+                <div class="tech-item" aria-hidden="true">
+                    <span class="tech-badge" style="--badge-bg:#E34F26;">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="#fff">
+                            <path
+                                d="M4 3h16l-1.5 16.5L12 21l-6.5-1.5L4 3zm3.1 3l.4 4.4h8.6l-.3 3-3.8 1-3.8-1-.2-2.2H6.4l.4 4.5L12 17.2l5.2-1.5.7-8H8.9l-.1-1.3h9.1l.2-2.4H7.1z" />
+                        </svg>
+                    </span>
+                    <span class="tech-name">HTML5</span>
+                </div>
+
+                <div class="tech-item" aria-hidden="true">
+                    <span class="tech-badge" style="--badge-bg:#1572B6;">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="#fff">
+                            <path
+                                d="M4 3h16l-1.5 16.5L12 21l-6.5-1.5L4 3zm12.8 5.9H8.7l.2 2.2h7.5l-.6 6.4-3.8 1.1-3.8-1.1-.2-2.6h2.2l.1 1.1 1.7.5 1.7-.5.2-2.4H8.1l-.6-6.6h9.9l-.6 1.9z" />
+                        </svg>
+                    </span>
+                    <span class="tech-name">CSS3</span>
+                </div>
+
+                <div class="tech-item" aria-hidden="true">
+                    <span class="tech-badge" style="--badge-bg:#F7DF1E;">
+                        <span class="tech-glyph" style="color:#111;">JS</span>
+                    </span>
+                    <span class="tech-name">JavaScript</span>
+                </div>
+
+                <div class="tech-item" aria-hidden="true">
+                    <span class="tech-badge" style="--badge-bg:#CC2927;">
+                        <span class="tech-glyph" style="font-size:9px;">SQL</span>
+                    </span>
+                    <span class="tech-name">SQL Server</span>
+                </div>
+
+                <div class="tech-item" aria-hidden="true">
+                    <span class="tech-badge" style="--badge-bg:#7952B3;">
+                        <span class="tech-glyph" style="font-size:9px;">B</span>
+                    </span>
+                    <span class="tech-name">Bootstrap</span>
+                </div>
+
+                <div class="tech-item" aria-hidden="true">
+                    <span class="tech-badge" style="--badge-bg:#0078D4;">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="#fff">
+                            <path d="M8.5 3.5L3 15.5h4.2L10 9l3.6 9H21L13.5 3.5H8.5z" />
+                        </svg>
+                    </span>
+                    <span class="tech-name">Azure</span>
+                </div>
+
+                <div class="tech-item" aria-hidden="true">
+                    <span class="tech-badge" style="--badge-bg:#F05032;">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4">
+                            <circle cx="6" cy="6" r="3" />
+                            <circle cx="18" cy="18" r="3" />
+                            <path d="M6 9v5a2 2 0 002 2h4" />
+                            <path d="M6 9v2a2 2 0 002 2h2" />
+                        </svg>
+                    </span>
+                    <span class="tech-name">Git</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== Education Timeline ========= -->
+    <section class="education-section">
+        <div class="edu-container">
+
+            <div class="edu-header">
+                <span class="edu-eyebrow">Education</span>
+                <h2 class="edu-title">Academic Timeline</h2>
+                <p class="edu-sub">From matriculation to a Computer Science degree in progress.</p>
+            </div>
+
+            <div class="edu-track">
+
+                <!-- Matric -->
+                <article class="edu-item">
+                    <div class="edu-node">
+                        <span class="edu-dot"></span>
+                    </div>
+                    <div class="edu-card">
+                        <span class="edu-year">2020</span>
+                        <h3 class="edu-degree">Matriculation</h3>
+                        <p class="edu-school">Fouji Foundation Model School</p>
+                        <span class="edu-grade">A+ Grade</span>
+                    </div>
+                </article>
+
+                <!-- Intermediate -->
+                <article class="edu-item">
+                    <div class="edu-node">
+                        <span class="edu-dot"></span>
+                    </div>
+                    <div class="edu-card">
+                        <span class="edu-year">2020 — 2022</span>
+                        <h3 class="edu-degree">Intermediate (Pre-Engineering)</h3>
+                        <p class="edu-school">Degree College, Larkana</p>
+                        <span class="edu-grade">A+ Grade</span>
+                    </div>
+                </article>
+
+                <!-- BS Computer Science -->
+                <article class="edu-item edu-item-current">
+                    <div class="edu-node">
+                        <span class="edu-dot edu-dot-current"></span>
+                    </div>
+                    <div class="edu-card">
+                        <span class="edu-year">2024 — Present</span>
+                        <h3 class="edu-degree">BS Computer Science</h3>
+                        <p class="edu-school">SZABIST University</p>
+                        <span class="edu-grade edu-grade-current">3.81 GPA · In Progress</span>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== Projects ========= -->
+    <section class="projects-section">
+        <div class="projects-container">
+
+            <div class="projects-header">
+                <span class="projects-eyebrow">Selected Work</span>
+                <h2 class="projects-title">Projects</h2>
+                <p class="projects-sub">A mix of marketing websites and full-stack web applications, built end to
+                    end.</p>
+            </div>
+
+            <div class="project-tabs" role="tablist" aria-label="Project categories">
+                <button class="tab-btn is-active" role="tab" aria-selected="true" aria-controls="tab-websites"
+                    data-target="tab-websites">
+                    Websites
+                </button>
+                <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-webapps"
+                    data-target="tab-webapps">
+                    Web Applications
+                </button>
+            </div>
+
+            <!-- ===== Websites ===== -->
+            <div class="project-grid project-grid-enter" id="tab-websites" role="tabpanel">
+
+                <article class="project-card">
+                    <div class="project-thumb" style="--thumb-a:#4F46E5;--thumb-b:#818CF8;">
+                        <div class="thumb-chrome"><span></span><span></span><span></span></div>
+                        <span class="project-type-badge">Website</span>
+                        <span class="thumb-mark">CB</span>
+                    </div>
+                    <div class="project-body">
+                        <h3 class="project-title">Corporate Business Site</h3>
+                        <p class="project-desc">Multi-page marketing site for a consulting firm — responsive layout,
+                            service pages, and a lead-capture contact form.</p>
+                        <div class="project-tags">
+                            <span class="pill pill-sm">HTML5</span>
+                            <span class="pill pill-sm">CSS3</span>
+                            <span class="pill pill-sm">Bootstrap</span>
+                            <span class="pill pill-sm">jQuery</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="icon-btn" aria-label="View source on GitHub">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.87-1.54-3.87-1.54-.53-1.33-1.29-1.69-1.29-1.69-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.07.78 2.16 0 1.56-.01 2.82-.01 3.2 0 .31.21.67.8.56A10.52 10.52 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="icon-btn icon-btn-primary" aria-label="Open live preview">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                    <path d="M15 3h6v6" />
+                                    <path d="M10 14 21 3" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-thumb" style="--thumb-a:#DB2777;--thumb-b:#F472B6;">
+                        <div class="thumb-chrome"><span></span><span></span><span></span></div>
+                        <span class="project-type-badge">Website</span>
+                        <span class="thumb-mark">RL</span>
+                    </div>
+                    <div class="project-body">
+                        <h3 class="project-title">Restaurant Landing Page</h3>
+                        <p class="project-desc">Single-page site with menu showcase, table reservation form, and
+                            smooth scroll sections tuned for mobile ordering traffic.</p>
+                        <div class="project-tags">
+                            <span class="pill pill-sm">HTML5</span>
+                            <span class="pill pill-sm">CSS3</span>
+                            <span class="pill pill-sm">JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="icon-btn" aria-label="View source on GitHub">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.87-1.54-3.87-1.54-.53-1.33-1.29-1.69-1.29-1.69-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.07.78 2.16 0 1.56-.01 2.82-.01 3.2 0 .31.21.67.8.56A10.52 10.52 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="icon-btn icon-btn-primary" aria-label="Open live preview">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                    <path d="M15 3h6v6" />
+                                    <path d="M10 14 21 3" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-thumb" style="--thumb-a:#0E7490;--thumb-b:#22D3EE;">
+                        <div class="thumb-chrome"><span></span><span></span><span></span></div>
+                        <span class="project-type-badge">Website</span>
+                        <span class="thumb-mark">PT</span>
+                    </div>
+                    <div class="project-body">
+                        <h3 class="project-title">Portfolio Template</h3>
+                        <p class="project-desc">Reusable component-based portfolio starter with theming support,
+                            built as an Angular library for freelance clients.</p>
+                        <div class="project-tags">
+                            <span class="pill pill-sm">Angular</span>
+                            <span class="pill pill-sm">TypeScript</span>
+                            <span class="pill pill-sm">SCSS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="icon-btn" aria-label="View source on GitHub">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.87-1.54-3.87-1.54-.53-1.33-1.29-1.69-1.29-1.69-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.07.78 2.16 0 1.56-.01 2.82-.01 3.2 0 .31.21.67.8.56A10.52 10.52 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="icon-btn icon-btn-primary" aria-label="Open live preview">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                    <path d="M15 3h6v6" />
+                                    <path d="M10 14 21 3" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- ===== Web Applications ===== -->
+            <div class="project-grid" id="tab-webapps" role="tabpanel" hidden>
+
+                <article class="project-card">
+                    <div class="project-thumb" style="--thumb-a:#7C3AED;--thumb-b:#A78BFA;">
+                        <div class="thumb-chrome"><span></span><span></span><span></span></div>
+                        <span class="project-type-badge">Web App</span>
+                        <span class="thumb-mark">IM</span>
+                    </div>
+                    <div class="project-body">
+                        <h3 class="project-title">Inventory Management System</h3>
+                        <p class="project-desc">Role-based dashboard for tracking stock levels, purchase orders, and
+                            supplier records across multiple warehouses in real time.</p>
+                        <div class="project-tags">
+                            <span class="pill pill-sm">ASP.NET Core MVC</span>
+                            <span class="pill pill-sm">Entity Framework</span>
+                            <span class="pill pill-sm">SQL Server</span>
+                            <span class="pill pill-sm">Bootstrap</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="icon-btn" aria-label="View source on GitHub">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.87-1.54-3.87-1.54-.53-1.33-1.29-1.69-1.29-1.69-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.07.78 2.16 0 1.56-.01 2.82-.01 3.2 0 .31.21.67.8.56A10.52 10.52 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="icon-btn icon-btn-primary" aria-label="Open live preview">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                    <path d="M15 3h6v6" />
+                                    <path d="M10 14 21 3" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-thumb" style="--thumb-a:#059669;--thumb-b:#34D399;">
+                        <div class="thumb-chrome"><span></span><span></span><span></span></div>
+                        <span class="project-type-badge">Web App</span>
+                        <span class="thumb-mark">EC</span>
+                    </div>
+                    <div class="project-body">
+                        <h3 class="project-title">E-Commerce Platform</h3>
+                        <p class="project-desc">Full storefront with cart, checkout, and an admin panel for product
+                            and order management, backed by a REST API.</p>
+                        <div class="project-tags">
+                            <span class="pill pill-sm">Angular</span>
+                            <span class="pill pill-sm">.NET Core Web API</span>
+                            <span class="pill pill-sm">SQL Server</span>
+                            <span class="pill pill-sm">REST APIs</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="icon-btn" aria-label="View source on GitHub">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.87-1.54-3.87-1.54-.53-1.33-1.29-1.69-1.29-1.69-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.07.78 2.16 0 1.56-.01 2.82-.01 3.2 0 .31.21.67.8.56A10.52 10.52 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="icon-btn icon-btn-primary" aria-label="Open live preview">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                    <path d="M15 3h6v6" />
+                                    <path d="M10 14 21 3" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-thumb" style="--thumb-a:#B45309;--thumb-b:#FBBF24;">
+                        <div class="thumb-chrome"><span></span><span></span><span></span></div>
+                        <span class="project-type-badge">Web App</span>
+                        <span class="thumb-mark">TM</span>
+                    </div>
+                    <div class="project-body">
+                        <h3 class="project-title">Task Management Dashboard</h3>
+                        <p class="project-desc">Kanban-style project tracker with team assignments, due-date
+                            reminders, and live status updates across boards.</p>
+                        <div class="project-tags">
+                            <span class="pill pill-sm">ASP.NET Core</span>
+                            <span class="pill pill-sm">Angular</span>
+                            <span class="pill pill-sm">SQL Server</span>
+                            <span class="pill pill-sm">SignalR</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="icon-btn" aria-label="View source on GitHub">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.87-1.54-3.87-1.54-.53-1.33-1.29-1.69-1.29-1.69-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.07.78 2.16 0 1.56-.01 2.82-.01 3.2 0 .31.21.67.8.56A10.52 10.52 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="icon-btn icon-btn-primary" aria-label="Open live preview">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                    <path d="M15 3h6v6" />
+                                    <path d="M10 14 21 3" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========== Contact ========= -->
+    <section class="contact-section" id="contact">
+        <div class="contact-container">
+
+            <div class="contact-header">
+                <span class="contact-eyebrow">Get In Touch</span>
+                <h2 class="contact-title">Let's Build Something</h2>
+                <p class="contact-sub">Have a project in mind or a role to fill? Send a message — I usually reply
+                    within a day.</p>
+            </div>
+
+            <div class="contact-grid">
+
+                <!-- Info Card -->
+                <div class="contact-info">
+                    <div class="contact-info-glow"></div>
+
+                    <h3 class="contact-info-title">Contact Details</h3>
+                    <p class="contact-info-desc">Reach out directly, or use the form — whichever's easier for you.
+                    </p>
+
+                    <div class="contact-info-list">
+                        <a href="mailto:faizal.hassan@example.com" class="contact-info-item">
+                            <span class="contact-info-icon">
+                                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="4" width="20" height="16" rx="2" />
+                                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                                </svg>
+                            </span>
+                            <span class="contact-info-text">
+                                <span class="contact-info-label">Email</span>
+                                <span class="contact-info-value">faizal.hassan@example.com</span>
+                            </span>
+                        </a>
+
+                        <div class="contact-info-item">
+                            <span class="contact-info-icon">
+                                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg>
+                            </span>
+                            <span class="contact-info-text">
+                                <span class="contact-info-label">Location</span>
+                                <span class="contact-info-value">Sindh, Pakistan</span>
+                            </span>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <span class="contact-info-icon">
+                                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <path d="M12 6v6l4 2" />
+                                </svg>
+                            </span>
+                            <span class="contact-info-text">
+                                <span class="contact-info-label">Availability</span>
+                                <span class="contact-info-value">Open for freelance &amp; remote roles</span>
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="contact-social">
+                        <a href="#" class="social-btn" aria-label="GitHub profile">
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.87-1.54-3.87-1.54-.53-1.33-1.29-1.69-1.29-1.69-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.07.78 2.16 0 1.56-.01 2.82-.01 3.2 0 .31.21.67.8.56A10.52 10.52 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-btn" aria-label="LinkedIn profile">
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M20.45 20.45h-3.56v-5.58c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.68H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.62 0 4.28 2.38 4.28 5.48v6.26ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45Z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-btn" aria-label="WhatsApp">
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.05-1.36A10 10 0 1 0 12 2Zm0 18.2a8.16 8.16 0 0 1-4.17-1.14l-.3-.18-3 .8.8-2.93-.19-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.24-.12-1.44-.71-1.67-.8-.22-.08-.38-.12-.55.13-.16.24-.63.79-.77.96-.14.16-.28.18-.53.06-.24-.12-1.02-.38-1.95-1.2-.72-.64-1.2-1.44-1.35-1.68-.14-.24-.02-.37.11-.5.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.32-.75-1.81-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.7 2.6 4.13 3.64.58.25 1.03.4 1.38.51.58.18 1.11.16 1.53.1.47-.07 1.44-.59 1.64-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28Z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Form Card -->
+                <form class="contact-form" id="contactForm" novalidate>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="cf-name">Name</label>
+                            <input type="text" id="cf-name" name="name" placeholder="Your name" autocomplete="name"
+                                required>
+                            <span class="form-error" data-error-for="name"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cf-email">Email</label>
+                            <input type="email" id="cf-email" name="email" placeholder="you@example.com"
+                                autocomplete="email" required>
+                            <span class="form-error" data-error-for="email"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="cf-subject">Subject</label>
+                        <input type="text" id="cf-subject" name="subject" placeholder="What's this about?" required>
+                        <span class="form-error" data-error-for="subject"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="cf-message">Message</label>
+                        <textarea id="cf-message" name="message" rows="5"
+                            placeholder="Tell me a bit about your project or role..." required></textarea>
+                        <span class="form-error" data-error-for="message"></span>
+                    </div>
+
+                    <button type="submit" class="form-submit">
+                        <span class="submit-label">Send Message</span>
+                        <span class="submit-spinner" aria-hidden="true"></span>
+                        <svg class="submit-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14" />
+                            <path d="m13 5 7 7-7 7" />
+                        </svg>
                     </button>
-                </div>
-            </nav>
-        </header>
-    </main>
+
+                    <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+                </form>
+
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
 </body>
 
 </html>
