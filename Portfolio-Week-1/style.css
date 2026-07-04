@@ -526,8 +526,8 @@ ul {
 
 /* Code body */
 .editor-body {
-    padding: 10px 20px 10px 0;
-    overflow: hidden;
+    padding: 10px 16px 10px 0;
+    overflow-x: auto;
     background: #FFFFFF;
 }
 
@@ -2345,13 +2345,15 @@ a.contact-info-item:hover .contact-info-value {
     }
 
     .editor-body {
-        padding: 6px 10px 6px 0;
-        overflow: hidden;
+        padding: 6px 0 6px 0;
+        overflow-x: auto;
     }
 
     .code-block {
         font-size: 10.5px;
         line-height: 1.5;
+        display: block;
+        min-width: max-content;
     }
 
     .ln {
@@ -2530,9 +2532,9 @@ a.contact-info-item:hover .contact-info-value {
     }
 
     .editor-body {
-        padding: 5px 8px 5px 0;
-        overflow: hidden;
-        /* Show fewer lines by capping height */
+        padding: 5px 0 5px 0;
+        overflow-x: auto;
+        overflow-y: hidden;
         max-height: 220px;
     }
 
@@ -2542,9 +2544,10 @@ a.contact-info-item:hover .contact-info-value {
     }
 
     .ln {
-        width: 14px;
-        margin-right: 8px;
+        width: 18px;
+        margin-right: 10px;
         font-size: 9.5px;
+        flex-shrink: 0;
     }
 
     /* Hide footer bar on small screens to save height */
@@ -2616,7 +2619,9 @@ a.contact-info-item:hover .contact-info-value {
 
     .editor-body {
         max-height: 180px;
-        overflow: hidden;
+        overflow-x: auto;
+        overflow-y: hidden;
+        padding: 5px 0;
     }
 
     .code-block {
